@@ -1,0 +1,6 @@
+@VuonVienXuStoreManagement_HostAddress = http://localhost:5227
+
+GET {{VuonVienXuStoreManagement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
